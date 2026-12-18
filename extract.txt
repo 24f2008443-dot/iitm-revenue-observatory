@@ -1,0 +1,39 @@
+Revenue Observatory extraction notes
+=====================================
+
+Assignment ID: a24a2b7185edca69ff507bad
+
+Method
+------
+1. Open the Revenue Observatory chart while the assessment is available.
+2. Select Week 1 in the week selector.
+3. Select each date button D01 through D06 and record the exact displayed
+   USD integer (do not estimate from the chart axis).
+4. Select Week 2 and repeat for D07 through D12.
+5. Enter the 12 exact displayed integers in report.json under the matching
+   date codes.
+6. Validate that all 12 keys exist and all values are whole-dollar integers.
+7. Commit report.json, README.md, and extract.txt together.
+
+Recorded values
+---------------
+Week 1:
+D01 = 14022
+D02 = 43689
+D03 = 34964
+D04 = 78053
+D05 = 54872
+D06 = 82773
+
+Week 2:
+D07 = 77609
+D08 = 86274
+D09 = 31053
+D10 = 70773
+D11 = 86312
+D12 = 85610
+
+Security
+--------
+Do not commit the assessment URL containing quizSign, sign-in links, access
+tokens, or student email addresses.
